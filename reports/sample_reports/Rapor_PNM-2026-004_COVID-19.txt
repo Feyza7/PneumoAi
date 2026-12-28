@@ -1,0 +1,29 @@
+======================================================================
+           TC SAĞLIK BİLİMLERİ - PNEUMOAI RADYOLOJİ ÖN RAPORU
+======================================================================
+Protokol No   : PNM-2026-004
+İnceleme Adı  : PA Akciğer Grafisi (Göğüs Röntgeni)
+Tarih / Saat  : 22.10.2026 - 20:37
+Kullanılan YZ : Süper Ensemble
+----------------------------------------------------------------------
+[KLİNİK ÖN TANI VE BULGULAR]
+  Ön Tanı Sınıfı       : COVID-19
+  Yapay Zeka Güveni    : %99.30
+  Lezyon Odak Bölgesi  : Sağ hemitoraks alt lob / bazal bölge (Grad-CAM Tespiti)
+  Radyolojik Patern    : Bilateral Periferik Buzlu Cam (Ground-Glass)
+
+[RADYOLOJİK İNCELEME]
+  Özellikle subplevral ve bazal ağırlıklı periferik yamalı buzlu cam opasiteleri ve interstisyel retikülasyon izlenmektedir.
+  Isı haritası (Grad-CAM) analizinde karar odağının 'Sağ hemitoraks alt lob / bazal bölge' üzerinde 
+  yoğunlaştığı saptanmıştır.
+
+[AYIRICI TANI & KLİNİK ÖNERİ]
+  - Diğer viral pnömoniler ve organize pnömoni ile benzerlik gösterebilir; epidemiyolojik öykü ve RT-PCR korelasyonu şarttır.
+  - Hastanın klinik tablosu (ateş, lökositoz, CRP, oksijen satürasyonu) ile 
+    korelasyonu ve uzman hekim kontrolü gereklidir.
+
+----------------------------------------------------------------------
+⚠️ YASAL BİLGİLENDİRME:
+Bu rapor PneumoAI Derin Öğrenme Karar Destek Sistemi tarafından 
+ön triyaj amacıyla üretilmiştir. Kesin tanı yerine geçmez.
+======================================================================

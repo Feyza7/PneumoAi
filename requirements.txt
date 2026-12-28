@@ -1,0 +1,8 @@
+albumentations<2
+numpy
+opencv-python
+pandas
+Pillow
+scikit-learn
+torch
+torchvision

@@ -1,0 +1,29 @@
+======================================================================
+           TC SAĞLIK BİLİMLERİ - PNEUMOAI RADYOLOJİ ÖN RAPORU
+======================================================================
+Protokol No   : PNM-2026-001
+İnceleme Adı  : PA Akciğer Grafisi (Göğüs Röntgeni)
+Tarih / Saat  : 22.10.2026 - 20:37
+Kullanılan YZ : Süper Ensemble
+----------------------------------------------------------------------
+[KLİNİK ÖN TANI VE BULGULAR]
+  Ön Tanı Sınıfı       : NORMAL
+  Yapay Zeka Güveni    : %98.50
+  Lezyon Odak Bölgesi  : Akciğer alanları homojen (Grad-CAM Tespiti)
+  Radyolojik Patern    : Fizyolojik Havalanma
+
+[RADYOLOJİK İNCELEME]
+  Her iki akciğer parankiminde aktif infiltrasyon veya konsolidasyon saptanmamıştır. Kardiyotorasik oran normaldir. Diyafragma kubbeleri ve sinüsler açıktır.
+  Isı haritası (Grad-CAM) analizinde karar odağının 'Akciğer alanları homojen' üzerinde 
+  yoğunlaştığı saptanmıştır.
+
+[AYIRICI TANI & KLİNİK ÖNERİ]
+  - Klinik semptom yoksa kontrol grafisi gerekmez.
+  - Hastanın klinik tablosu (ateş, lökositoz, CRP, oksijen satürasyonu) ile 
+    korelasyonu ve uzman hekim kontrolü gereklidir.
+
+----------------------------------------------------------------------
+⚠️ YASAL BİLGİLENDİRME:
+Bu rapor PneumoAI Derin Öğrenme Karar Destek Sistemi tarafından 
+ön triyaj amacıyla üretilmiştir. Kesin tanı yerine geçmez.
+======================================================================

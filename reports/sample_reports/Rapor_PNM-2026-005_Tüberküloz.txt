@@ -1,0 +1,29 @@
+======================================================================
+           TC SAĞLIK BİLİMLERİ - PNEUMOAI RADYOLOJİ ÖN RAPORU
+======================================================================
+Protokol No   : PNM-2026-005
+İnceleme Adı  : PA Akciğer Grafisi (Göğüs Röntgeni)
+Tarih / Saat  : 22.10.2026 - 20:37
+Kullanılan YZ : ViT-B/16
+----------------------------------------------------------------------
+[KLİNİK ÖN TANI VE BULGULAR]
+  Ön Tanı Sınıfı       : TÜBERKÜLOZ
+  Yapay Zeka Güveni    : %97.60
+  Lezyon Odak Bölgesi  : Sağ hemitoraks üst zon / apikal bölge (Grad-CAM Tespiti)
+  Radyolojik Patern    : Apikal / Üst Lob Kavitasyon ve Fibronodüler Tutulum
+
+[RADYOLOJİK İNCELEME]
+  Özellikle apikoposterior segmentlerde konsolidasyon, asiner nodüller ve kaviter lezyon şüphesi oluşturan lüsensiler izlenmektedir.
+  Isı haritası (Grad-CAM) analizinde karar odağının 'Sağ hemitoraks üst zon / apikal bölge' üzerinde 
+  yoğunlaştığı saptanmıştır.
+
+[AYIRICI TANI & KLİNİK ÖNERİ]
+  - Kaviter mantar enfeksiyonları ve malignite dışlanmalı; balgam ARB testi önerilir.
+  - Hastanın klinik tablosu (ateş, lökositoz, CRP, oksijen satürasyonu) ile 
+    korelasyonu ve uzman hekim kontrolü gereklidir.
+
+----------------------------------------------------------------------
+⚠️ YASAL BİLGİLENDİRME:
+Bu rapor PneumoAI Derin Öğrenme Karar Destek Sistemi tarafından 
+ön triyaj amacıyla üretilmiştir. Kesin tanı yerine geçmez.
+======================================================================

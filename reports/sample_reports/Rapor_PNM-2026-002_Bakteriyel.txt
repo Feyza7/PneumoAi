@@ -1,0 +1,29 @@
+======================================================================
+           TC SAĞLIK BİLİMLERİ - PNEUMOAI RADYOLOJİ ÖN RAPORU
+======================================================================
+Protokol No   : PNM-2026-002
+İnceleme Adı  : PA Akciğer Grafisi (Göğüs Röntgeni)
+Tarih / Saat  : 22.10.2026 - 20:37
+Kullanılan YZ : ConvNeXt-Tiny
+----------------------------------------------------------------------
+[KLİNİK ÖN TANI VE BULGULAR]
+  Ön Tanı Sınıfı       : BAKTERIYEL
+  Yapay Zeka Güveni    : %92.40
+  Lezyon Odak Bölgesi  : Sol hemitoraks alt lob / bazal bölge (Grad-CAM Tespiti)
+  Radyolojik Patern    : Lober / Segmental Konsolidasyon
+
+[RADYOLOJİK İNCELEME]
+  Hava bronkogramlarının eşlik edebileceği dansite artışı, segmental opasifikasyon ve fokal konsolidasyon alanı izlenmektedir.
+  Isı haritası (Grad-CAM) analizinde karar odağının 'Sol hemitoraks alt lob / bazal bölge' üzerinde 
+  yoğunlaştığı saptanmıştır.
+
+[AYIRICI TANI & KLİNİK ÖNERİ]
+  - Viral pnömoni ve lober atelektazi ile ayırıcı tanı yapılmalıdır. Bakteriyel etiyoloji ön plandadır.
+  - Hastanın klinik tablosu (ateş, lökositoz, CRP, oksijen satürasyonu) ile 
+    korelasyonu ve uzman hekim kontrolü gereklidir.
+
+----------------------------------------------------------------------
+⚠️ YASAL BİLGİLENDİRME:
+Bu rapor PneumoAI Derin Öğrenme Karar Destek Sistemi tarafından 
+ön triyaj amacıyla üretilmiştir. Kesin tanı yerine geçmez.
+======================================================================
